@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Stylish HTML Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center-page" id="startPage">
+    <div class="box">
+        <h1 style="font-size:45px; color:#5a45ff;">✨ Welcome to the HTML Quiz ✨</h1>
+        <p style="text-align:center; font-size:20px;">
+            15 random questions will be selected from a total of 50.
+        </p>
+
+        <div style="text-align:center; margin-top:25px;">
+            <button class="btn" onclick="startQuiz()">Start Quiz</button>
+        </div>
+    </div>
+</div>
+
+<div class="center-page" id="quizPage" style="display:none;">
+    <div class="box">
+        <h2>Question <span id="qNumber">1</span> / 15</h2>
+        <h3 id="qText"></h3>
+
+        <div id="optionsHere"></div>
+
+        <div style="text-align:center;">
+            <button class="btn" onclick="prevQuestion()">Previous</button>
+            <button class="btn" onclick="nextQuestion()">Next</button>
+        </div>
+
+        <div style="text-align:center; margin-top:20px;">
+            <button class="btn" onclick="submitQuiz()">Submit Quiz</button>
+        </div>
+    </div>
+</div>
+
+<div class="center-page" id="resultPage" style="display:none;">
+    <div class="box">
+        <h1>🎉 Quiz Completed 🎉</h1>
+        <p class="score" id="score"></p>
+
+        <div style="text-align:center;">
+            <button class="btn" onclick="restart()">Try Again</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

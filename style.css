@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    /* Removed "Poppins" since it wasn't linked/available in the original code */
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4f3df5, #7f00ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CENTER ELEMENT */
+.center-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BIG MAIN BOX */
+.box {
+    width: 80%;
+    max-width: 900px; /* BIGGER CONTAINER */
+    background: white;
+    color: black;
+    padding: 45px;
+    border-radius: 18px;
+    box-shadow: 0px 0px 30px rgba(255, 255, 255, 0.35);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.btn {
+    padding: 14px 25px;
+    background: linear-gradient(135deg, #6a5af9, #8870ff);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    font-size: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.option {
+    padding: 14px;
+    background: #f2f2f2;
+    margin: 12px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    font-size: 17px;
+}
+
+.option:hover {
+    background: #e7e7e7;
+}
+
+.selected {
+    border-color: #7b61ff;
+    background: #e7ddff;
+}
+
+.score {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+}
